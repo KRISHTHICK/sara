@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>⚡ Energy Grid Fault Diagnosis</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <h1>⚡ Energy Grid Fault Diagnosis Agent</h1>
+
+  <button onclick="checkStatus()">Check Backend Status</button>
+  <p id="status">Not checked</p>
+
+  <h2>Upload SCADA Log CSV</h2>
+  <input type="file" id="logFile">
+  <button onclick="uploadLog()">Upload CSV</button>
+
+  <h2>Run Diagnosis</h2>
+  <input type="text" id="query" placeholder="Type your query...">
+  <button onclick="diagnose()">Diagnose</button>
+
+  <pre id="output"></pre>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+pandas
+requests
+faiss-cpu
+python-dotenv
+openai>=1.0.0

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Energy Grid Agent</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <h1>⚡ Energy Grid Fault Diagnosis</h1>
+  <input type="file" id="logFile">
+  <button onclick="uploadLog()">Upload Log</button>
+  <br><br>
+  <input type="text" id="query" placeholder="Enter diagnosis query">
+  <button onclick="diagnose()">Diagnose</button>
+  <pre id="output"></pre>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
